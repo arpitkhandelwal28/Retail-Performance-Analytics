@@ -194,9 +194,6 @@ The project's Business Requirements Document is available in the repository:
 
 **Arpit Khandelwal**
 
-B.Tech Computer Science & Engineering | Microsoft DP-600 & DP-700 Certified
-
-- [LinkedIn](https://www.linkedin.com/in/arpitkhandelwal28/)
 - [GitHub](https://github.com/arpitkhandelwal28)
 
 ---
